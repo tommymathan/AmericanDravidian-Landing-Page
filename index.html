@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>American Dravidian — AI Development & Video Production</title>
+  <meta name="description" content="We architect, build, and ship AI-powered software. Full-stack AI development, agent architecture, and video production for startups and enterprises.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body>
+  <!-- Three.js Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- CRT Effects -->
+  <div class="scanlines"></div>
+  <div class="vignette"></div>
+  <div class="static-noise" id="static-noise"></div>
+
+  <!-- Radio Receiver Body -->
+  <div class="radio">
+    <!-- Top Panel -->
+    <div class="radio-panel top-panel">
+      <div class="screw"></div>
+      <div class="panel-titles">
+        <div class="brand-name">AMERICAN DRAVIDIAN</div>
+        <div class="model-name">AD-2026</div>
+      </div>
+      <div class="screw"></div>
+    </div>
+
+    <!-- Screen Section -->
+    <div class="screen-section">
+      <div class="screen-bezel">
+        <div class="screen-glass">
+          <div class="screen-content" id="codec-content">
+            <!-- Page 0: HOME (140.85) -->
+            <div class="codec-page active" data-page="0">
+              <div class="content-header">INCOMING TRANSMISSION</div>
+              <h1 class="codec-title">AMERICAN DRAVIDIAN</h1>
+              <p class="codec-text">We architect, build, and ship AI-powered software.</p>
+              <p class="codec-text dim">Full-stack AI development. Agent architecture. Video production. From concept to deployment.</p>
+              <div class="codec-action">
+                <a href="#" class="codec-btn" id="book-call-btn">ESTABLISH CONNECTION</a>
+              </div>
+              <p class="codec-hint">&#9664; rotate TUNE knob to navigate &#9654;</p>
+            </div>
+
+            <!-- Page 1: SERVICES (141.12) -->
+            <div class="codec-page" data-page="1">
+              <div class="content-header">TRANSMISSION: CAPABILITIES</div>
+              <div class="codec-grid">
+                <div class="codec-card">
+                  <h3>AI Development</h3>
+                  <p>Custom AI applications, integrations, and end-to-end automation systems built for production.</p>
+                  <div class="codec-tags"><span>LLMs</span><span>RAG</span><span>Fine-tuning</span><span>MLOps</span></div>
+                </div>
+                <div class="codec-card">
+                  <h3>Agent Architecture</h3>
+                  <p>Autonomous agents that reason, plan, and execute. Multi-agent orchestration at scale.</p>
+                  <div class="codec-tags"><span>Agents</span><span>Tool Use</span><span>Orchestration</span></div>
+                </div>
+                <div class="codec-card">
+                  <h3>Full-Stack Engineering</h3>
+                  <p>Production systems from frontend to infrastructure. Streaming pipelines, K8s, and everything between.</p>
+                  <div class="codec-tags"><span>React</span><span>Python</span><span>Kafka</span><span>K8s</span></div>
+                </div>
+                <div class="codec-card">
+                  <h3>Video Production</h3>
+                  <p>Short-form, long-form, commercials. Full video strategy and distribution.</p>
+                  <div class="codec-tags"><span>Short-form</span><span>Long-form</span><span>Commercials</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Page 2: ABOUT (141.80) -->
+            <div class="codec-page" data-page="2">
+              <div class="content-header">TRANSMISSION: OPERATIVE PROFILE</div>
+              <div class="codec-profile">
+                <p class="codec-text">Founded by <strong>Tommy</strong> &mdash; a software engineer with a decade of experience building production systems at scale.</p>
+                <p class="codec-text dim">From streaming infrastructure processing billions in transactions at Rocket Loans, to building products at Microsoft, SmartX, and Later Social &mdash; the experience runs deep.</p>
+                <p class="codec-text highlight">We don't just prototype. We ship.</p>
+                <div class="codec-stats">
+                  <div class="stat"><span class="stat-value">10+</span><span class="stat-label">YRS ENG</span></div>
+                  <div class="stat"><span class="stat-value">B+</span><span class="stat-label">TRANSACTIONS</span></div>
+                </div>
+                <div class="codec-tags company-tags">
+                  <span>Microsoft</span><span>Rocket Loans</span><span>SmartX</span><span>Later Social</span>
+                </div>
+                <div class="codec-tags">
+                  <span>Python</span><span>React</span><span>Kafka</span><span>K8s</span><span>Docker</span><span>AWS</span><span>LLMs</span><span>Agents</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Page 3: PROJECTS (142.00) -->
+            <div class="codec-page" data-page="3">
+              <div class="content-header">TRANSMISSION: ACTIVE OPERATIONS</div>
+              <div class="codec-ops">
+                <div class="op-item">
+                  <div class="op-status"><span class="status-dot"></span> ACTIVE</div>
+                  <h3>The American Astrology Company</h3>
+                  <p>AI-powered astrology platform blending ancient wisdom with modern technology.</p>
+                </div>
+                <div class="op-item">
+                  <div class="op-status"><span class="status-dot"></span> ACTIVE</div>
+                  <h3>Progressive Overload</h3>
+                  <p>Intelligent fitness tracking and programming, powered by data-driven training insights.</p>
+                </div>
+                <div class="op-item">
+                  <div class="op-status"><span class="status-dot"></span> ACTIVE</div>
+                  <h3>American Dravidian</h3>
+                  <p>Language learning platform for South Indian languages, connecting diaspora with their roots.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Page 4: CONTACT (142.96) -->
+            <div class="codec-page" data-page="4">
+              <div class="content-header">TRANSMISSION: ESTABLISH CONNECTION</div>
+              <h2 class="codec-title contact-title">Let's build something.</h2>
+              <p class="codec-text">Book a free strategy call and let's figure out how AI can work for you.</p>
+              <div class="codec-action">
+                <a href="#" class="codec-btn">BOOK A CALL &rarr;</a>
+              </div>
+              <p class="codec-text dim contact-email">or reach out at <a href="mailto:hello@americandravidian.com">hello@americandravidian.com</a></p>
+              <p class="codec-text dim">&copy; 2026 American Dravidian</p>
+            </div>
+          </div>
+          <div class="screen-scanlines"></div>
+          <canvas id="oscilloscope" class="oscilloscope"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Frequency Dial Strip -->
+    <div class="dial-section">
+      <div class="dial-window">
+        <div class="dial-scale">
+          <span class="dial-mark" data-freq="0">140.85</span>
+          <span class="dial-mark" data-freq="1">141.12</span>
+          <span class="dial-mark" data-freq="2">141.80</span>
+          <span class="dial-mark" data-freq="3">142.00</span>
+          <span class="dial-mark" data-freq="4">142.96</span>
+        </div>
+        <div class="dial-needle" id="dial-needle"></div>
+      </div>
+      <div class="dial-label">FM &middot; MHz</div>
+    </div>
+
+    <!-- Control Panel -->
+    <div class="controls-section">
+      <!-- Left: Volume Knob -->
+      <div class="control-group">
+        <div class="knob-wrapper">
+          <div class="knob" id="volume-knob">
+            <div class="knob-cap">
+              <div class="knob-indicator"></div>
+            </div>
+          </div>
+        </div>
+        <div class="control-label">VOLUME</div>
+      </div>
+
+      <!-- Center: Signal + Readout -->
+      <div class="control-center">
+        <div class="signal-meter">
+          <div class="meter-label">SIGNAL</div>
+          <div class="meter-bars" id="signal-bars">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="freq-readout">
+          <span class="freq-number" id="freq-number">140.85</span>
+          <span class="freq-unit">MHz</span>
+        </div>
+        <div class="status-led" id="status-led">
+          <div class="led"></div>
+          <span>LOCK</span>
+        </div>
+      </div>
+
+      <!-- Right: Tune Knob -->
+      <div class="control-group">
+        <div class="knob-wrapper">
+          <div class="knob tune-knob" id="tune-knob">
+            <div class="knob-cap">
+              <div class="knob-indicator"></div>
+            </div>
+          </div>
+        </div>
+        <div class="control-label">TUNE</div>
+      </div>
+    </div>
+
+    <!-- Bottom Panel -->
+    <div class="radio-panel bottom-panel">
+      <div class="screw"></div>
+      <div class="panel-titles">
+        <div class="model-subtitle">SOLID STATE &middot; AI RECEIVER</div>
+      </div>
+      <div class="screw"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
